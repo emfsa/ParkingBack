@@ -11,7 +11,7 @@ private:
 	string _name;
 	vector<string> _carNumbers;
 	string _cardNumber;
-
+	unsigned int _userId;
 	string _activeCar;
 	bool _isParked = false;
 	string _currentParkingId;
@@ -41,7 +41,9 @@ public:
 	const string& getCardNumber() const{
 		return _cardNumber;
 	}
-
+	const unsigned int getUserId() const {
+		return _userId;
+	}
 	
 	const string& getActiveCar() const
 	{
